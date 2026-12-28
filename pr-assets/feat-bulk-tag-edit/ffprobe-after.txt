@@ -1,0 +1,21 @@
+# ffprobe after the bulk edits (Last Call.mp3 and Hollow.mp3 are chmod 0444)
+Rust Belt - Live at the Mill/01 Iron Lung.mp3 | tag:title=Iron Lung|tag:album=Live at the Mill|tag:album_artist=Rust Belt|tag:genre=Rock|tag:date=2012
+-rw-r--r--
+Rust Belt - Live at the Mill/02 Gravel.mp3 | tag:title=Gravel|tag:album=Live at the Mill|tag:album_artist=Rust Belt|tag:genre=Rock|tag:date=2012
+-rw-r--r--
+Rust Belt - Live at the Mill/03 Bottle Rocket.mp3 | tag:title=Bottle Rocket|tag:album=Live at the Mill|tag:album_artist=Rust Belt|tag:genre=Rock|tag:date=2012
+-rw-r--r--
+Rust Belt - Live At The Mill (Disc 2)/04 Engine Room.mp3 | tag:title=Engine Room|tag:date=2012|tag:album=Live at the Mill|tag:genre=Rock|tag:disc=2
+-rw-r--r--
+Rust Belt - Live At The Mill (Disc 2)/05 Last Call.mp3 | tag:title=Last Call|tag:album=Live At The Mill (Disc 2)|tag:genre=rock|tag:date=2012
+-r--r--r--
+Rust Belt - Live At The Mill (Disc 2)/06 Encore.mp3 | tag:title=Encore|tag:date=2012|tag:album=Live at the Mill|tag:genre=Rock|tag:disc=2
+-rw-r--r--
+Mara Quinn - Unsorted/01 Sunday Morning.mp3 | tag:title=Sunday Morning|tag:genre=Folk|tag:album=Riverbed Sessions|tag:date=2023
+-rw-r--r--
+Mara Quinn - Unsorted/02 Hollow.mp3 | tag:title=Hollow|tag:album=Unsorted|tag:genre=Folk|tag:date=0
+-r--r--r--
+Mara Quinn - Unsorted/03 Sparrow.mp3 | tag:title=Sparrow|tag:genre=Folk|tag:album=Riverbed Sessions|tag:date=2023
+-rw-r--r--
+Mara Quinn - Unsorted/04 Riverbed.mp3 | tag:title=Riverbed|tag:genre=Folk|tag:album=Riverbed Sessions|tag:date=2023
+-rw-r--r--
